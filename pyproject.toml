@@ -1,0 +1,6 @@
+[project]
+name = "predictdb-download-stats"
+version = "0.1.0"
+description = "Snapshots of PredictDB Zenodo download counts"
+requires-python = ">=3.10"
+dependencies = []

@@ -1,0 +1,13 @@
+record_id,label,group,in_total,notes
+3518299,GTEx v8 MASHR eQTL/sQTL models + covariances,models,yes,
+3519321,GTEx v8 Elastic Net eQTL/sQTL models + covariances,models,yes,
+4895174,BrainXcan database,models,yes,
+13929785,"scPrediXcan models, islet cell types (T2D)",models,yes,
+15318900,"scPrediXcan models, islet cell types (re-upload of 13929785)",models,yes,re-upload
+14346661,"scPrediXcan models, immune cell types (OneK1K)",models,yes,
+18124207,scPrediXcan toy example / protocol datasets,datasets,yes,
+17544851,scPrediXcan real example data,datasets,yes,
+16538482,Geuvadis genotype data (1000 Genomes),datasets,yes,
+7551845,"MASHR cross-population models (Wheeler lab, not ours)",other,no,not ours
+14113421,MetaXcan software release v0.8.0 (not models),other,no,software
+1405610,MetaXcan software (concept record; all versions),other,no,software concept record
